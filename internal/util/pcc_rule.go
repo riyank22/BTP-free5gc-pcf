@@ -11,6 +11,8 @@ import (
 var MediaTypeTo5qiMap = map[models.MediaType]int32{
 	models.MediaType_AUDIO:       1,
 	models.MediaType_VIDEO:       2,
+	"UAV_CRITICAL":               3, // Low Latency
+	"UAV_TELEMETRY":              4, // Non-Critical
 	models.MediaType_APPLICATION: 2,
 	models.MediaType_DATA:        9,
 	models.MediaType_CONTROL:     9,
